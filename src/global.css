@@ -68,8 +68,8 @@
 	--sidebar-border: oklch(0.922 0 0);
 	--sidebar-ring: oklch(0.708 0 0);
 
-	--font-headings: "Inter" "Inter override";
-	--font-body: "Inter" "Inter override";
+	--font-family-headings: "Inter";
+	--font-family-body: "Inter";
 }
 
 :root[data-font-heading-style="sans"] {
