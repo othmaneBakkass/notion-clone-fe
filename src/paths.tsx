@@ -19,4 +19,8 @@ export const paths = {
 		path: "/doc/:name",
 		id: "document.name",
 	},
+	catchAll: {
+		path: "*",
+		id: "catchAll",
+	},
 } as const;
