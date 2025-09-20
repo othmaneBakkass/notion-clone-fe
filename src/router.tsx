@@ -21,13 +21,28 @@ export const router = createBrowserRouter([
 	{
 		path: paths.signIn.path,
 		id: paths.signIn.id,
+		lazy: {
+			Component: async () =>
+				(await import("./components/sign-in/page.tsx")).SignInPage,
+		},
+		HydrateFallback: PageFallBack,
 	},
 	{
 		path: paths.signUp.path,
 		id: paths.signUp.id,
+		lazy: {
+			Component: async () =>
+				(await import("./components/sign-up/page.tsx")).SignUpPage,
+		},
+		HydrateFallback: PageFallBack,
 	},
 	{
 		path: paths.document.path,
 		id: paths.document.id,
+		lazy: {
+			Component: async () =>
+				(await import("./components/document/page.tsx")).DocumentPage,
+		},
+		HydrateFallback: PageFallBack,
 	},
 ]);
