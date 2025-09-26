@@ -1,12 +1,12 @@
+import { ErrorBoundary } from "@components/layouts/base/error.tsx";
+import { lazy } from "react";
 import { createBrowserRouter } from "react-router";
 import { paths } from "./paths";
-import { lazy } from "react";
-import { ErrorBoundary } from "@components/layouts/base/error.tsx";
 
 const PageFallBack = lazy(() =>
 	import("@components/layouts/base/fallback.tsx").then((m) => ({
 		default: m.Fallback,
-	}))
+	})),
 );
 
 export const router = createBrowserRouter([

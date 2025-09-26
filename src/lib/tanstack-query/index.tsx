@@ -1,6 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
-import { Children } from "../types";
+import type { Children } from "../types";
 
 export const queryClient = new QueryClient({
 	defaultOptions: {

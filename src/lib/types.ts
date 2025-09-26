@@ -8,19 +8,17 @@ export type ClassName = {
 	className?: string;
 };
 
-export type ResultError<TError extends any> = {
+export type ResultError<TError> = {
 	ok: false;
 	error: TError;
 };
 
-export type ResultData<TData extends any> = {
+export type ResultData<TData> = {
 	ok: true;
 	data: TData;
 };
 
-export type Result<TData extends any, TError extends any> =
-	| ResultData<TData>
-	| ResultError<TError>;
+export type Result<TData, TError> = ResultData<TData> | ResultError<TError>;
 
 export type GetResultError<T extends Result<any, any>> = Exclude<
 	T,
